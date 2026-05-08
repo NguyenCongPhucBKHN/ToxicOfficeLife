@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19820ffe993e4492a4403ec135fee582, type: 3}
+  m_Name: RemoteConfigSetting
+  m_EditorClassIdentifier: 
+  mAdsRemoteConfigs:
+  - key: enable_banner_ad
+    mapping:
+      mIosId: enable_banner_ad
+      mAndroidId: enable_banner_ad
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: enable_interstitial_ad
+    mapping:
+      mIosId: enable_interstitial_ad
+      mAndroidId: enable_interstitial_ad
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: enable_mrec_ad
+    mapping:
+      mIosId: enable_mrec_ad
+      mAndroidId: enable_mrec_ad
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: enable_aoa_ad
+    mapping:
+      mIosId: enable_aoa_ad
+      mAndroidId: enable_aoa_ad
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: enable_rewarded_ad
+    mapping:
+      mIosId: enable_rewarded_ad
+      mAndroidId: enable_rewarded_ad
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: enable_rewarded_interstitial_ad
+    mapping:
+      mIosId: enable_rewarded_interstitial_ad
+      mAndroidId: enable_rewarded_interstitial_ad
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: enable_native_ad
+    mapping:
+      mIosId: enable_native_ad
+      mAndroidId: enable_native_ad
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: enable_collapsible_banner
+    mapping:
+      mIosId: enable_collapsible_banner
+      mAndroidId: enable_collapsible_banner
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: interval_load_ads
+    mapping:
+      mIosId: interval_load_ads
+      mAndroidId: interval_load_ads
+    defaultValue:
+      mIosId: 5
+      mAndroidId: 5
+  - key: min_pause_second_to_show_aoa_ad
+    mapping:
+      mIosId: min_pause_second_to_show_aoa_ad
+      mAndroidId: min_pause_second_to_show_aoa_ad
+    defaultValue:
+      mIosId: 0
+      mAndroidId: 0
+  - key: aoa_start_session
+    mapping:
+      mIosId: aoa_start_session
+      mAndroidId: aoa_start_session
+    defaultValue:
+      mIosId: 2
+      mAndroidId: 2
+  - key: interstitial_ad_interval
+    mapping:
+      mIosId: interstitial_ad_interval
+      mAndroidId: interstitial_ad_interval
+    defaultValue:
+      mIosId: 15
+      mAndroidId: 15
+  - key: interstitial_ad_start_level
+    mapping:
+      mIosId: interstitial_ad_start_level
+      mAndroidId: interstitial_ad_start_level
+    defaultValue:
+      mIosId: 1
+      mAndroidId: 1
+  - key: interstitial_ad_active_placements
+    mapping:
+      mIosId: interstitial_ad_active_placements
+      mAndroidId: interstitial_ad_active_placements
+    defaultValue:
+      mIosId: 
+      mAndroidId: 
+  - key: delay_first_inters_ad_interval
+    mapping:
+      mIosId: delay_first_inters_ad_interval
+      mAndroidId: delay_first_inters_ad_interval
+    defaultValue:
+      mIosId: 0
+      mAndroidId: 0
+  - key: delay_first_inters_new_session
+    mapping:
+      mIosId: delay_first_inters_new_session
+      mAndroidId: delay_first_inters_new_session
+    defaultValue:
+      mIosId: 0
+      mAndroidId: 0
+  - key: reset_inter_ad_interval_after_reward_ad
+    mapping:
+      mIosId: reset_inter_ad_interval_after_reward_ad
+      mAndroidId: reset_inter_ad_interval_after_reward_ad
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: colapsible_banner_ad_interval
+    mapping:
+      mIosId: colapsible_banner_ad_interval
+      mAndroidId: colapsible_banner_ad_interval
+    defaultValue:
+      mIosId: 0
+      mAndroidId: 0
+  - key: enable_collapsible_banner_fallback
+    mapping:
+      mIosId: enable_collapsible_banner_fallback
+      mAndroidId: enable_collapsible_banner_fallback
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  - key: use_aoa_admob
+    mapping:
+      mIosId: use_aoa_admob
+      mAndroidId: use_aoa_admob
+    defaultValue:
+      mIosId: true
+      mAndroidId: true
+  mMiscRemoteConfigs: []
+  mGameRemoteConfigs: []

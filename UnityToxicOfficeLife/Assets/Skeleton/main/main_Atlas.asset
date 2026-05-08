@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: main_Atlas
+  m_EditorClassIdentifier: 
+  textureLoadingMode: 0
+  onDemandTextureLoader: {fileID: 0}
+  atlasFile: {fileID: 4900000, guid: 3cafcbd58ea856342a8b26be457bd18e, type: 3}
+  materials:
+  - {fileID: 2100000, guid: ccce1c0e226fc9e45809dfdf1d38262a, type: 2}
+  - {fileID: 2100000, guid: b9f5b71263b265241b4be9b0286b171b, type: 2}
+  - {fileID: 2100000, guid: 94f8b307d30c7c64b8f814be840b88bf, type: 2}
+  - {fileID: 2100000, guid: 02e426b3a184f1546a53a9b604772eb1, type: 2}
+  - {fileID: 2100000, guid: b232e9809e21d8546b4979c79bfbec3f, type: 2}

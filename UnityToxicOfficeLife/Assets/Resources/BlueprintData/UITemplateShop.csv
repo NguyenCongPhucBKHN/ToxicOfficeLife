@@ -1,0 +1,12 @@
+Id,UnlockType,Price,CurrencyID
+main,SoftCurrency,0,Coin
+main_1,SoftCurrency,0,Coin
+main_2,SoftCurrency,0,Coin
+main_3,SoftCurrency,700,Coin
+main_4,SoftCurrency,800,Coin
+main_5,SoftCurrency,900,Coin
+main_6,SoftCurrency,1000,Coin
+main_7,Ads,2,None
+main_8,SoftCurrency,1200,Coin
+main_9,SoftCurrency,1300,Coin
+main_10,SoftCurrency,100,Coin

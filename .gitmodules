@@ -1,0 +1,12 @@
+[submodule "UnityToxicOfficeLife/Packages/com.gdk.core"]
+	path = UnityToxicOfficeLife/Packages/com.gdk.core
+	url = git@github.com:GameDevelopmentKit/GameFoundation.git
+[submodule "UnityToxicOfficeLife/Assets/UITemplate"]
+	path = UnityToxicOfficeLife/Assets/UITemplate
+	url = git@github.com:The1Studio/UITemplate.git
+[submodule "UnityToxicOfficeLife/Packages/com.gdk.3rd"]
+	path = UnityToxicOfficeLife/Packages/com.gdk.3rd
+	url = git@github.com:GameDevelopmentKit/ThirdPartyServices.git
+[submodule "UnityToxicOfficeLife/Assets/SoftBody2D"]
+	path = UnityToxicOfficeLife/Assets/SoftBody2D
+	url = git@github.com:The1Studio/SoftBody2D.git

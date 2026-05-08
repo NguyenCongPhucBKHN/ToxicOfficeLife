@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Dialogue_1
+  m_EditorClassIdentifier: 
+  m_GroupName: Dialogue_1
+  m_Data:
+    m_SerializedData: []
+  m_GUID: ac7aca9dca4c056469e490c10f9768db
+  m_SerializeEntries:
+  - m_GUID: d182eb95e5646c54e92488de634c3b0a
+    m_Address: 1_2_4
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0591d952c1dc17428d8e51b25e1c723
+    m_Address: 1_2_3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1fd498caf385ff43bc57f55541ee8f5
+    m_Address: 1_2_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb22baa8d6e03304f9d6add2cc69b18c
+    m_Address: 1_2_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd932a1f106d02b4da9cef6fcefeb925
+    m_Address: 1_1_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20c1d3376d951f741acb07098ba70ff3
+    m_Address: 1_1_3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73b0b0778444d84459f773afc33a4f5a
+    m_Address: 1_1_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55979e84f3fbebf40a6097095e039a8b
+    m_Address: 1_1_4
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5da16d924cc7e5245997a420aa183197
+    m_Address: Welcome
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e40680bfc1dc0a4c8f811876fd66439
+    m_Address: GossipFail
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: eee19707acf4bf14fb469d64e7fb846a, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: eada0d8642501cd449c9d117c71ebee9, type: 2}
+    - {fileID: 11400000, guid: 26a4fd7e7d90fb54caf1e17b9b74cd1f, type: 2}

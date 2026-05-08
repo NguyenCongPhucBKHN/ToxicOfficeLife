@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Dialogue_3
+  m_EditorClassIdentifier: 
+  m_GroupName: Dialogue_3
+  m_Data:
+    m_SerializedData: []
+  m_GUID: d3bc8f8eba483f34db00bdc2a97b3787
+  m_SerializeEntries:
+  - m_GUID: 38ab36a6098874f48bd7c2eceb4bf2fb
+    m_Address: MacarongDialogue
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d291a29a9136937419b6aefe0f47d833
+    m_Address: 3_1_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3a5bdba7d4e09047a34e64763df7d9b
+    m_Address: 3_2_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec49f3c6037fb704e95f927b55634ae8
+    m_Address: 3_2_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3ef853693a9475438593346b04b864c
+    m_Address: 3_2_3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27c697b3e1ccb334da87e9a2f402a665
+    m_Address: 3_4_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 655ae821d5e3aa14797e335ee8420c60
+    m_Address: 3_5_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c4b4042f279d9b4096da7860939430b
+    m_Address: 3_6_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0017c5e2f31bbc41b6473532e6cf672
+    m_Address: 3_6_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2be25f9ed3557fa48b5635409d655755
+    m_Address: 3_6_3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38fa206cef2bd1a41a11de7ab0cb771e
+    m_Address: RestartVampire
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e0acef2aafd1d44dba6d09b9fb4a700
+    m_Address: 3_3_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: eee19707acf4bf14fb469d64e7fb846a, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d51b12761eb720042b51f475545760ee, type: 2}
+    - {fileID: 11400000, guid: 6af8dc47e1d519047b0badcafc42987d, type: 2}

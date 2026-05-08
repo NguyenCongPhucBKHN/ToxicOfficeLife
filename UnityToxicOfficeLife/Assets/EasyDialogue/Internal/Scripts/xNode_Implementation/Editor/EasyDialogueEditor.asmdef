@@ -1,0 +1,21 @@
+{
+    "name": "EasyDialogueEditor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:0372de2521526a44b8d3d6ef180532b6",
+        "GUID:002c1bbed08fa44d282ef34fd5edb138",
+        "GUID:b8e24fd1eb19b4226afebb2810e3c19b",
+        "GUID:15c0f1c25d4d1a74d85a83c3ceda9e75"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

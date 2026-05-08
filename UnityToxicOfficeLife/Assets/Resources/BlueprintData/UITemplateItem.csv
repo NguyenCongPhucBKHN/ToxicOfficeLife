@@ -1,0 +1,12 @@
+Id,Name,Description,UnlockType,CurrencyID,Price,ImageAddress,Category,IsDefaultItem
+main,main,Good,Ads,,0,main,Character,TRUE
+main_1,main_1,Good,SoftCurrency,Coin,200,main_1,Character,FALSE
+main_2,main_2,Good,SoftCurrency,Coin,300,main_2,Character,FALSE
+main_3,main_3,Good,IAP,com.abc.pack1,0,main_3,Character,FALSE
+main_4,main_4,Good,IAP,com.abc.pack1,0,main_4,Character,FALSE
+main_5,main_5,Good,Ads,,0,main_5,Character,FALSE
+main_6,main_6,Good,SoftCurrency,Coin,400,main_6,Character,FALSE
+main_7,main_7,Good,IAP,com.abc.pack1,0,main_7,Character,FALSE
+main_8,main_8,Good,IAP,com.abc.pack1,0,main_8,Character,FALSE
+main_9,main_9,Good,IAP,com.abc.pack1,0,main_9,Character,FALSE
+main_10,main_10,Good,IAP,com.abc.pack1,0,main_10,Character,FALSE

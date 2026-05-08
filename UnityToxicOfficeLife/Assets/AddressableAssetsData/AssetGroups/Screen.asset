@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Screen
+  m_EditorClassIdentifier: 
+  m_GroupName: Screen
+  m_Data:
+    m_SerializedData: []
+  m_GUID: db740cab29f18c84fa2b94dc3ce3f3aa
+  m_SerializeEntries:
+  - m_GUID: 040bfddb3e8aa1346bf08247a604ec39
+    m_Address: GamePlayScreenView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7778450375a6b241b6c7641facaeafc
+    m_Address: DialoguePopUpView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7c569b90b987f5428e2c5b30543344d
+    m_Address: MiniGameScreenView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ee9c4b4e16369940a4385dff89fa723
+    m_Address: CollectionPopUpView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb358b09f554a484bac50399a3bb371d
+    m_Address: SpreadWinPopUpView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71154fddee93c9b479d916d8f71854fc
+    m_Address: EndChapterScreenView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3adc4a0db5042174ba7c6f2b70da86c5
+    m_Address: FailOnMapPopUpView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f8d7a262e70d4949870000d53c624f7
+    m_Address: SpinSkinPopUpView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8e0846c5b0203c45a440f7f29797adc
+    m_Address: UpgradePopUpView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 648ce96af4a231d4983aae01636b1a35
+    m_Address: ShopIAPGameScreenView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4db2d254e0ae7e44a958936a621953f9
+    m_Address: WelComeStartGameScreenView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: eee19707acf4bf14fb469d64e7fb846a, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: b600fb98a44569149b017d722c0166c6, type: 2}
+    - {fileID: 11400000, guid: a1325b271ed9a3a4083415d4b531e0de, type: 2}
